@@ -1,0 +1,6 @@
+java -jar target/AttachmentBodyReplacer-1.0.0.jar `
+  --attachmentCsv "C:\work\Attachment.csv" `
+  --outputCsv "C:\work\output.csv" `
+  --resultCsv "C:\work\Attachment_updated.csv" `
+  --encoding "UTF-8" `
+  --logFile "C:\work\replace_log.txt"

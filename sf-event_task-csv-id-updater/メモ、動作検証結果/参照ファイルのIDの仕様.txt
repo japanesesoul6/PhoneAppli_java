@@ -1,0 +1,58 @@
+Todo Task 00T 4623202件
+行動 Event 00U 59737件
+
+関連先(WhatId)
+ 見積 Quote 0Q0
+ 商品 Product2 01t
+ 商談 Opportunity 006
+ キャンペーン Campaign 701
+ 契約 Contract 800
+ ケース Case 500
+ 取引先 Account 001
+
+名前(WhoId)
+ リード Lead 00Q
+ 取引先責任者 Contact 003
+
+
+
+SELECT QualifiedApiName, Label, KeyPrefix, IsCustomizable, NamespacePrefix FROM EntityDefinition WHERE KeyPrefix != null ORDER BY QualifiedApiName
+
+新環境
+ 見積 Quote オブジェクトなし
+ 商品 Product2 
+ 商談 Opportunity 
+ キャンペーン Campaign 
+ 契約 Contract 800
+ ケース Case 500
+ 取引先 Account 001
+
+名前(WhoId)
+ リード Lead 00Q
+ 取引先責任者 Contact 003
+
+
+
+ownerid
+005gK0000167mY1QAI
+
+accountid
+001dL00001kwV3eQAE　001gK00000bE7IxQAK
+001dL00001kyI3uQAE　001gK00000bE7IyQAK
+001dL00001kyI3vQAE　001gK00000bE7IzQAK
+001dL00001kyI3wQAE　001gK00000bE7J0QAK
+
+contactid
+003dL00001YdKZ4QAN　003gK00000NXM1JQAX
+003dL00001Yem9tQAB　003gK00000NXM1KQAX
+003dL00001Yem9uQAB　003gK00000NXM1LQAX
+003dL00001Yem9vQAB　003gK00000NXM1MQAX
+
+
+
+
+
+
+
+
+
