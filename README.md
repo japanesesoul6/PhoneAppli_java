@@ -1,1 +1,2 @@
 # PhoneAppli_java
+commitしてpush
